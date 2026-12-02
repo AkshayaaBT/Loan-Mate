@@ -1,0 +1,586 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dream Home Solutions</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f7fb;
+    color: #243047;
+}
+
+header {
+    background: #102c50;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    color: #f4c76a;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #f4c76a;
+}
+
+.hero {
+    background: linear-gradient(120deg, #102c50, #245b83);
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    background: #f4c76a;
+    color: #102c50;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #e8b74e;
+}
+
+section {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #102c50;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.intro {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding: 28px 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+.card h3 {
+    color: #174c76;
+    margin-bottom: 12px;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+.calculator {
+    max-width: 650px;
+    background: white;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px #00000015;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd3dc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.result {
+    background: #eaf3fa;
+    color: #102c50;
+    padding: 18px;
+    margin-top: 20px;
+    border-radius: 7px;
+    line-height: 1.8;
+    display: none;
+}
+
+.result strong {
+    font-size: 20px;
+}
+
+.documents {
+    max-width: 600px;
+    margin: 25px auto;
+    text-align: left;
+    line-height: 2.2;
+}
+
+.documents li {
+    list-style: none;
+}
+
+.documents li::before {
+    content: "✓ ";
+    color: #16845b;
+    font-weight: bold;
+}
+
+#application {
+    background: #eaf1f8;
+}
+
+footer {
+    background: #102c50;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+footer a {
+    color: #f4c76a;
+}
+
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+        line-height: 2;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 40px 5%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h2>Dream Home Solutions</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#loans">Loans</a>
+        <a href="#emi">EMI Calculator</a>
+        <a href="#eligibility">Eligibility</a>
+        <a href="#application">Apply</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<div class="hero" id="home">
+    <h1>Your Dream Home Starts Here!</h1>
+    <p>
+        Find the right home loan solution for your future.
+        Explore loan options, calculate your EMI and
+        check your estimated loan eligibility.
+    </p>
+    <a href="#eligibility" class="btn">Check Eligibility</a>
+    <a href="#emi" class="btn">Calculate EMI</a>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>Why Dream Home Solutions?</h2>
+    <p class="intro">
+        Buying a home is one of life's biggest milestones.
+        We created Dream Home Solutions to make home loan
+        information easier to understand and accessible.
+        Our website helps customers explore loan options,
+        estimate monthly payments and understand basic
+        eligibility requirements in one place.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Easy Process</h3>
+            <p>Simple access to useful home loan information.</p>
+        </div>
+
+        <div class="card">
+            <h3>Quick Calculations</h3>
+            <p>Calculate estimated monthly EMI instantly.</p>
+        </div>
+
+        <div class="card">
+            <h3>Transparency</h3>
+            <p>Understand loan costs and repayment details.</p>
+        </div>
+    </div>
+</section>
+
+<!-- LOAN TYPES -->
+<section id="loans">
+    <h2>Our Loan Solutions</h2>
+    <p>Explore different types of home loans.</p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🏠 Home Purchase Loan</h3>
+            <p>Financial assistance for purchasing a new or resale home.</p>
+        </div>
+
+        <div class="card">
+            <h3>🏗️ Home Construction Loan</h3>
+            <p>Financial support for constructing your own house.</p>
+        </div>
+
+        <div class="card">
+            <h3>🔨 Home Renovation Loan</h3>
+            <p>Funds for repairing, renovating and improving your home.</p>
+        </div>
+
+        <div class="card">
+            <h3>🏡 Home Extension Loan</h3>
+            <p>Financial assistance for adding rooms or extending your house.</p>
+        </div>
+    </div>
+</section>
+
+<!-- EMI CALCULATOR -->
+<section id="emi">
+    <h2>Home Loan EMI Calculator</h2>
+    <p>Calculate your estimated monthly instalment.</p>
+
+    <div class="calculator">
+
+        <label>Loan Amount (₹)</label>
+        <input type="number" id="loanAmount"
+        placeholder="Example: 3000000" min="1">
+
+        <label>Annual Interest Rate (%)</label>
+        <input type="number" id="interestRate"
+        value="8.5" min="0.1" max="30" step="0.1">
+
+        <label>Loan Tenure (Years)</label>
+        <input type="number" id="tenure"
+        value="20" min="1" max="40">
+
+        <button class="btn" onclick="calculateEMI()">
+            Calculate EMI
+        </button>
+
+        <div class="result" id="emiResult"></div>
+    </div>
+</section>
+
+<!-- ELIGIBILITY CHECKER -->
+<section id="eligibility">
+    <h2>Check Your Loan Eligibility</h2>
+    <p>Enter your financial details for an estimated eligibility calculation.</p>
+
+    <div class="calculator">
+
+        <label>Monthly Income (₹)</label>
+        <input type="number" id="income"
+        placeholder="Example: 50000" min="1">
+
+        <label>Existing Monthly EMI (₹)</label>
+        <input type="number" id="existingEMI"
+        placeholder="Example: 5000" value="0" min="0">
+
+        <label>Expected Annual Interest Rate (%)</label>
+        <input type="number" id="eligibleRate"
+        value="8.5" min="0.1" max="30" step="0.1">
+
+        <label>Preferred Loan Tenure (Years)</label>
+        <select id="eligibleTenure">
+            <option value="10">10 Years</option>
+            <option value="15">15 Years</option>
+            <option value="20" selected>20 Years</option>
+            <option value="25">25 Years</option>
+            <option value="30">30 Years</option>
+        </select>
+
+        <button class="btn" onclick="checkEligibility()">
+            Check My Eligibility
+        </button>
+
+        <div class="result" id="eligibilityResult"></div>
+    </div>
+</section>
+
+<!-- DOCUMENTS -->
+<section id="documents">
+    <h2>Documents Required</h2>
+    <p>Common documents requested by home loan lenders:</p>
+
+    <div class="documents">
+        <ul>
+            <li>Identity proof (Aadhaar / PAN)</li>
+            <li>Address proof</li>
+            <li>Recent salary slips (for salaried applicants)</li>
+            <li>Bank statements</li>
+            <li>Income tax returns, where applicable</li>
+            <li>Property-related documents</li>
+        </ul>
+    </div>
+</section>
+
+<!-- APPLICATION -->
+<section id="application">
+    <h2>Request a Home Loan Consultation</h2>
+    <p>Fill in the details below to try the demo application form.</p>
+
+    <div class="calculator">
+
+        <form id="loanForm">
+
+            <label>Full Name</label>
+            <input type="text" id="customerName"
+            placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" id="customerEmail"
+            placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" id="customerPhone"
+            placeholder="10-digit mobile number"
+            pattern="[6-9][0-9]{9}" required>
+
+            <label>Loan Type</label>
+            <select id="loanType" required>
+                <option value="">Select Loan Type</option>
+                <option>Home Purchase Loan</option>
+                <option>Home Construction Loan</option>
+                <option>Home Renovation Loan</option>
+                <option>Home Extension Loan</option>
+            </select>
+
+            <label>Required Loan Amount (₹)</label>
+            <input type="number" id="requestedAmount"
+            min="1" placeholder="Enter loan amount" required>
+
+            <button type="submit" class="btn">
+                Submit Request
+            </button>
+
+        </form>
+
+        <div class="result" id="formResult"></div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>What is a home loan?</h3>
+            <p>A home loan is a loan provided by a lender to help finance the purchase or construction of a house.</p>
+        </div>
+
+        <div class="card">
+            <h3>What is EMI?</h3>
+            <p>EMI means Equated Monthly Instalment, the amount paid every month towards a loan.</p>
+        </div>
+
+        <div class="card">
+            <h3>What affects eligibility?</h3>
+            <p>Income, existing financial commitments, credit history, age and lender policies can affect eligibility.</p>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <h3>Dream Home Solutions</h3>
+    <p>Your Dream Home, Our Priority.</p>
+    <p>Contact: akshayaa@dreamhomesolutions.in</p>
+    <p>© 2026 Dream Home Solutions. Home Loan  website.</p>
+    <p>Loan estimates are illustrative only and do not guarantee approval.</p>
+</footer>
+
+<script>
+
+// EMI CALCULATOR
+function calculateEMI() {
+
+    let P = Number(document.getElementById("loanAmount").value);
+    let annualRate = Number(document.getElementById("interestRate").value);
+    let years = Number(document.getElementById("tenure").value);
+
+    let result = document.getElementById("emiResult");
+
+    if (!Number.isFinite(P) || !Number.isFinite(annualRate) ||
+        !Number.isFinite(years) || P <= 0 ||
+        annualRate <= 0 || annualRate > 30 ||
+        years < 1 || years > 40) {
+
+        alert("Please enter valid loan details.");
+        return;
+    }
+
+    let r = annualRate / 12 / 100;
+    let n = years * 12;
+
+    let emi = P * r * Math.pow(1 + r, n) /
+              (Math.pow(1 + r, n) - 1);
+
+    let totalPayment = emi * n;
+    let totalInterest = totalPayment - P;
+
+    result.style.display = "block";
+
+    result.innerHTML =
+        "<h3>Your EMI Details</h3>" +
+        "Monthly EMI: <strong>₹" + Math.round(emi).toLocaleString("en-IN") + "</strong><br>" +
+        "Total Interest: ₹" + Math.round(totalInterest).toLocaleString("en-IN") + "<br>" +
+        "Total Payment: ₹" + Math.round(totalPayment).toLocaleString("en-IN");
+}
+
+
+// ELIGIBILITY CHECKER
+function checkEligibility() {
+
+    let income = Number(document.getElementById("income").value);
+    let existingEMI = Number(document.getElementById("existingEMI").value);
+    let rate = Number(document.getElementById("eligibleRate").value);
+    let years = Number(document.getElementById("eligibleTenure").value);
+
+    let result = document.getElementById("eligibilityResult");
+
+    if (!Number.isFinite(income) || !Number.isFinite(existingEMI) ||
+        !Number.isFinite(rate) || income <= 0 ||
+        existingEMI < 0 || existingEMI >= income ||
+        rate <= 0 || rate > 30) {
+
+        alert("Please enter valid financial details.");
+        return;
+    }
+
+    // Demo assumption: up to 40% of monthly income
+    // may be available for all loan EMIs.
+
+    let affordableEMI = (income * 0.40) - existingEMI;
+
+    if (affordableEMI <= 0) {
+        result.style.display = "block";
+        result.innerHTML =
+            "<h3>Estimated Eligibility</h3>" +
+            "Based on this demo calculation, no additional EMI capacity is available.";
+        return;
+    }
+
+    let r = rate / 12 / 100;
+    let n = years * 12;
+
+    let eligibleAmount = affordableEMI *
+        (Math.pow(1 + r, n) - 1) /
+        (r * Math.pow(1 + r, n));
+
+    result.style.display = "block";
+
+    result.innerHTML =
+        "<h3>Estimated Eligibility</h3>" +
+        "Affordable monthly EMI: <strong>₹" +
+        Math.round(affordableEMI).toLocaleString("en-IN") +
+        "</strong><br>" +
+        "Estimated eligible loan amount: <strong>₹" +
+        Math.round(eligibleAmount).toLocaleString("en-IN") +
+        "</strong><br><br>" +
+        "<small>This is an illustrative estimate using a 40% income assumption, not an actual lender eligibility decision.</small>";
+}
+
+
+// DEMO APPLICATION FORM
+document.getElementById("loanForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    let name = document.getElementById("customerName").value;
+
+    let result = document.getElementById("formResult");
+
+    result.style.display = "block";
+
+    result.innerHTML =
+        "<h3>Request Validated Successfully!</h3>" +
+        "Thank you, " + escapeHTML(name) + "!<br>" +
+        "Your demo application form has been completed.<br>" +
+        "<small>This demonstration does not transmit or save your personal details. No real loan application has been submitted.</small>";
+
+    this.reset();
+});
+
+function escapeHTML(value) {
+    return value.replace(/[&<>"']/g, function(char) {
+        return {
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#39;"
+        }[char];
+    });
+}
+
+</script>
+
+</body>
+</html>
